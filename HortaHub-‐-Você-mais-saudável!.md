@@ -31,5 +31,4 @@ O modelo de domínio do HortaHub estrutura o fluxo de assinatura semanal, vincul
 A arquitetura utiliza **herança** para organizar as categorias de produtos e planos, além de uma **composição** entre Pedido e Cesta. Essa abordagem garante que a seleção de itens seja tratada como parte exclusiva de cada ciclo de entrega, enquanto a agregação com Produto permite o reuso do catálogo de itens do sistema.
 
 O arquivo para o diagrama (desenvolvido com o software StarUML) está disponível no repositório para melhorr visualização e futuras edições.
-<img width="1244" height="396" alt="image" src="https://github.com/user-attachments/assets/c2dec848-000c-42ef-afa8-5cabbf0489eb" />
-
+<img width="1811" height="563" alt="image" src="https://github.com/user-attachments/assets/076b2cf3-dc83-49f5-b3e5-41860703078f" />
