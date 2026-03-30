@@ -24,3 +24,8 @@ Acesso ao Figma: https://www.figma.com/proto/Eul1K6IzIVOcjpgDtrKDrc/ProjetoDePST
 Video de apresentação das telas: https://youtu.be/3g55zlZEpAc
 
 Parte das interfaces foram implementadas utilizando SwiftUI, framework moderno da Apple Inc. para desenvolvimento de aplicações iOS. Disponível no repositório
+
+## Diagrama de Classes de Domínio
+
+<img width="1244" height="396" alt="image" src="https://github.com/user-attachments/assets/c2dec848-000c-42ef-afa8-5cabbf0489eb" />
+
