@@ -1,6 +1,6 @@
 # Diagrama de sequencia do projeto de assinatura:
 
-A modelagem proposta para o sistema "Frutas em Casa" estrutura o fluxo de assinatura e montagem de cestas semanais de hortifruti. O processo inicia com a autenticação do assinante via SMS e a seleção de um plano de assinatura, que define os limites de quantidade para cada categoria de produto. A dinâmica principal consiste na personalização da cesta pelo usuário, que escolhe itens entre frutas, legumes e verduras, respeitando as regras do plano escolhido e as disponibilidades do catálogo atualizado.  
+A modelagem proposta para o sistema "Frutas em Casa (HortHub)" estrutura o fluxo de assinatura e montagem de cestas semanais de hortifruti. O processo inicia com a autenticação do assinante via SMS e a seleção de um plano de assinatura, que define os limites de quantidade para cada categoria de produto. A dinâmica principal consiste na personalização da cesta pelo usuário, que escolhe itens entre frutas, legumes e verduras, respeitando as regras do plano escolhido e as disponibilidades do catálogo atualizado.  
 
 * O fechamento da operação ocorre em etapas integradas:
 
