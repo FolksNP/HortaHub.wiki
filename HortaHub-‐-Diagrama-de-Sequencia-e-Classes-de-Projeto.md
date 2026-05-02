@@ -18,3 +18,6 @@ A modelagem proposta para o sistema "Frutas em Casa" estrutura o fluxo de assina
 
 
 # Diagrama de Classes de Projeto
+
+<img width="1719" height="595" alt="image" src="https://github.com/user-attachments/assets/e49dfbfd-96cd-4523-b50c-26893767bcb3" />
+
