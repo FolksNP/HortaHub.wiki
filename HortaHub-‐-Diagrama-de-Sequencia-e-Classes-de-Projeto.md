@@ -21,3 +21,10 @@ A modelagem proposta para o sistema "Frutas em Casa" estrutura o fluxo de assina
 
 <img width="1719" height="595" alt="image" src="https://github.com/user-attachments/assets/e49dfbfd-96cd-4523-b50c-26893767bcb3" />
 
+O sistema "Frutas em Casa (HortHub)" é estruturado para gerir assinaturas de cabazes hortícolas, conectando o Assinante a um PlanoAssinatura através de um Contrato formal. Cada plano define o custo semanal e utiliza a classe LimiteCategoria para controlar a quantidade de produtos permitida em cada categoria, como frutas ou legumes.
+
+A operação logística baseia-se na criação de um Pedido, que gera uma Cesta composta por diversos itens. Cada ItemCesta refere-se a um Produto específico, que armazena informações de preço, unidade de medida e safra, sendo devidamente classificado pela CategoriaProduto.
+
+No âmbito financeiro, o sistema processa o Pagamento vinculando o valor total ao CartãoCredito do cliente. A transação é validada por uma OperadoraCartao, garantindo que o fluxo de cobrança esteja em conformidade com o plano submetido.
+
+Por fim, a modelagem foca na organização de endereços e histórico de pedidos, permitindo que o assinante receba suas entregas em diferentes locais cadastrados. Essa estrutura em classes facilita a manutenção do código e a escalabilidade do projeto ao longo do tempo.
