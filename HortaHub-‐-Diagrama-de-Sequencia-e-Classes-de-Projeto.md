@@ -14,7 +14,7 @@ A modelagem proposta para o sistema "Frutas em Casa (HortHub)" estrutura o fluxo
 
 ## Diagrama:
 
-<img width="1404" height="940" alt="image" src="https://github.com/user-attachments/assets/04c5dc70-af43-4617-8cd3-3ed51f17a233" />
+<img width="1024" height="947" alt="image" src="https://github.com/user-attachments/assets/79a28105-67be-46c3-998f-b3748fe51416" />
 
 
 # Diagrama de Classes de Projeto
