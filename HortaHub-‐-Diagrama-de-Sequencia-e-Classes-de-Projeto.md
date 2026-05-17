@@ -19,7 +19,8 @@ A modelagem proposta para o sistema "Frutas em Casa (HortHub)" estrutura o fluxo
 
 # Diagrama de Classes de Projeto
 
-<img width="1719" height="595" alt="image" src="https://github.com/user-attachments/assets/e49dfbfd-96cd-4523-b50c-26893767bcb3" />
+<img width="1846" height="784" alt="image" src="https://github.com/user-attachments/assets/58126477-18af-43ef-a64c-ad90b7d4b0a4" />
+
 
 O sistema "Frutas em Casa (HortHub)" é estruturado para gerir assinaturas de cabazes hortícolas, conectando o Assinante a um PlanoAssinatura através de um Contrato formal. Cada plano define o custo semanal e utiliza a classe LimiteCategoria para controlar a quantidade de produtos permitida em cada categoria, como frutas ou legumes.
 
